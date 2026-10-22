@@ -1,0 +1,2 @@
+It will be a bit sparse at the beginning, but here is where the andr36oid team will keep the official documentation for the project.
+More will get added as we go. If you would like to contribute, please reach out, we will gladly give you write access.
