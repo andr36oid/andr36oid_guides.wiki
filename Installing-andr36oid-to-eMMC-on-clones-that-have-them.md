@@ -1,3 +1,4 @@
+### How to install
 The console has a guided installer that will guide you through the process. However, for safety reasons, the Android kernel normally does not power the eMMC. You first need to enable it.
 
 * Open Settings > System > Advanced > Kernel Tweaks
@@ -9,8 +10,8 @@ The console has a guided installer that will guide you through the process. Howe
 
 The install wizard will backup your existing eMMC data. It is highly recommended to copy that backup off the SD card to a secure location should you ever want to return to the manufacturer OS install, or need the boot files contained within.
 
+### Warning
 I have tested eMMC install on three clones, and all of them have succeeded.
 
-That being said, this messes with the deepest level of storage media your console has.
-
-A full brick would be unexpected, but it is not entirely impossible.
+**That being said, this messes with the deepest level of storage media your console has.**
+**A full brick would be unexpected, but it is not entirely impossible.**
