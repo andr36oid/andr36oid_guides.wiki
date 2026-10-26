@@ -1,3 +1,12 @@
+~
+
+|
+
+|
+
+|
+
+|
 ```
 kenny@andr36oid-server:/data/andr36oid/release# toilet -f mono12 "andr36oid"
 
