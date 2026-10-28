@@ -27,7 +27,7 @@ the big ones:
 
 apps:
 
-- the first start asks which extra apps you want. they install offline from the card from an "AUTOAPK" partition that gets deleted during the second boot. *If your console keeps showing the "removing autoapk partition", it is indicative of a failing or fake capacity SD card you should test with h2testw.*
+- the first start asks which extra apps you want. they install offline from the card from an "AUTOAPK" partition that gets deleted during the second boot. *If your console keeps showing the "removing first boot partitions", it is indicative of a failing or fake capacity SD card you should test with h2testw.*
 - setup shows each step, a progress bar with the time left and what the card is doing. if it gets interrupted, it carries on after a restart
 - button tutorial and a much bigger Quick start guide (clones, batteries, controllers, emulators, heatsink mods)
 - Music, based on [D-PAD Player](https://github.com/jbriones95/D-PAD-Player), with 11 CC0/public domain Lo-Fi tracks to try it with
