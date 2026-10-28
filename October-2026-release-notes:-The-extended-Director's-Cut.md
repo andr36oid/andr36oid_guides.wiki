@@ -188,7 +188,7 @@ stability and fixes:
 
 translations:
 
-- For our andr36oid custom UIs: German, Spanish, French, Indonesian, Japanese, Polish, Portuguese, Russian, Turkish and Simplified Chinese (AI translations)
+- For our andr36oid custom UIs: German, Spanish, French, Indonesian, Japanese, Polish, Portuguese, Russian, Turkish, Simplified Chinese and Korean (AI translations)
 - RetroArch menus work in those languages without downloading fonts first
 
 
