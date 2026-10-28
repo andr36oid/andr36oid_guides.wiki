@@ -10,6 +10,12 @@ The console has a guided installer that will guide you through the process. Howe
 
 The install wizard will backup your existing eMMC data. It is highly recommended to copy that backup off the SD card to a secure location should you ever want to return to the manufacturer OS install, or need the boot files contained within.
 
+### The "Royal Setup"
+I call this the royal setup, because it literally doubles your data rates in some scenarios.
+The principle is simple: You install andr36oid to your eMMC, but leave user data on your SD card (which you keep in the console). This accomplishes one thing: System reads go to the eMMC, and only game and app activity ever touch your SD card. This way, the eMMC does all the system-loading stuff, and the SD card can focus solely on loading game data.
+
+If you can set it up like this, you will gain faster app and game launches and your eMMC no longer goes to waste, if you would use an SD card anyway.
+
 ### Warning
 I have tested eMMC install on three clones, and all of them have succeeded.
 
