@@ -24,6 +24,7 @@ the big ones:
 - performance overlay with your game's real FPS and a bunch of other stats
 - new power menu where you can see and close running apps
 - Kernel Tweaks: all the hardware knobs in one place, and you can share your settings as a profile
+- completely redesigned notification center. press Fn+Y anytime to open it for quick shortcuts. if you use overclocks (and other features), they will be added into that menu when you first turn them on so you can quickly toggle them. it is lean when first starting to use the system. if you are playing music, media controls also show up here.
 
 apps:
 
@@ -50,7 +51,7 @@ pick a task in the wizard (PC setup, controller, drive, network, sound card, kee
 - sound card: PC audio comes out of the console's speaker or headphones
 - soundboard: plays clips into the PC as a microphone. 12 included, add your own in `EASYROMS/soundboard`
 - USB network to a PC or another console (NCM or RNDIS), with help for Moonlight and Game Boy/GBA link. no internet sharing
-- screen off during a session: Select + R1 turns it off, Start + Select turns it back on, holding Start + Select ends the session
+- screen off during a session: Select + R1 turns it off, Start + Select turns it back on, holding Start + Select ends the session *screen off is problematic right now, set the brightness to minimum with Fn+VolDown*
 
 *This feature is experimental and the UI and some modes have bugs. Nothing here should break your console.*
 
