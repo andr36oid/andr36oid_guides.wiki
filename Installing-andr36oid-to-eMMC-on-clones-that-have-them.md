@@ -16,6 +16,9 @@ The principle is simple: You install andr36oid to your eMMC, but leave user data
 
 If you can set it up like this, you will gain faster app and game launches and your eMMC no longer goes to waste, if you would use an SD card anyway.
 
+There is no tutorial here; the guided installer offers this as an option during the installation. This is just to make you aware of its benefits.
+You also gain an additional tile in your power menu (one for SD, one for eMMC activity).
+
 ### Warning
 I have tested eMMC install on three clones, and all of them have succeeded.
 
