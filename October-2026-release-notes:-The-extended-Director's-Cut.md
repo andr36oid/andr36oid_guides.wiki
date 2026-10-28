@@ -18,7 +18,7 @@ the big ones:
 - the whole UI got reworked for the controller. mouse mode is still there and a lot better, but you shouldn't need it day to day
 - faster. the system is compressed EROFS now, apps start roughly twice as fast and it boots faster too. RAM is a lot less tight, so "app not responding" and crashes shouldn't be a normal thing anymore
 - USB Device Emulator: plug the console into a PC and it can be a controller, keyboard + mouse, USB stick, CD drive, sound card or network adapter. **alpha, might be buggy**, and what works depends on how your clone wired its USB port. I've already installed a computer using the R36S as the boot drive, mouse and keyboard at the same time
-- play touch-only games: an integrated joystick-to-touchscreen mapper lets you assign a joystick to a screen region, and directly use it to interact with an on-screen element
+- play touch-only games: an integrated gamepad-to-touchscreen mapper lets you assign a joystick and buttons to a screen region, and directly use them to interact with an on-screen element
 - eMMC install: put andr36oid on a clone's built-in storage and boot without a system card. **beta, read the eMMC section**
 - new launcher: Simple UI if you mostly want your apps, Daijishou if you want your games by system. pick in setup. **warning: initial emulator setup only runs if you pick Daijishou here. if you pick SimpleUI, the console will behave like previous versions and expect you to set it up yourself. If you want to emulate, always choose Daijishou. It does not prevent you from still using SimpleUI later from Settings, or by launching it from Daijishou.**
 - overclock everything: screen refresh rate, CPU, GPU, RAM
