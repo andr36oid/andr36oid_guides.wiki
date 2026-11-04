@@ -1,4 +1,4 @@
-**Short answer:** Use the official flasher!
+**Short answer:** Please use the official flasher!
 
 **Long answer:**
 
