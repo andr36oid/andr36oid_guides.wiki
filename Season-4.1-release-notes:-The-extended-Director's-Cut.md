@@ -1,8 +1,10 @@
-This is a mostly complete list of what I did between the December release and this one. It goes with the short notes in the [release itself](https://github.com/andr36oid/releases/releases).
+This is a list of fixes after the last public release of andr36oid.
+It goes with the short notes in the [release itself](https://github.com/andr36oid/releases/releases).
 
 ***
 
-### Season 4.1 - tested on: the usual ones
+### Season 4.1 - Concrete
+_cus it's solid, get it?_
 
 **THIS RELEASE MUST BE INSTALLED WITH THE [andr36oid SD flasher v1.1.1 or newer](https://github.com/andr36oid/andr36oid_sdflasher/releases).** the flasher downloads the image and the apps for you.
 
